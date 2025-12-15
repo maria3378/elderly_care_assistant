@@ -1,0 +1,16 @@
+# Firebase
+.firebase/
+.firebaserc.local
+
+# Node
+node_modules/
+npm-debug.log*
+yarn-error.log*
+
+# Environment variables
+.env
+.env.local
+
+# OS
+.DS_Store
+Thumbs.db
